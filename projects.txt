@@ -1,0 +1,27 @@
+=== Project Entry ===
+Project Name : Smart Parking System
+Team Leader : Yağız Karakaya
+Team Size : 1–3
+Project Type : Web
+Start Date : 18.02.2005
+Record Time : 04/03/2026 22:12:26
+====================
+
+=== Project Entry ===
+Project Name : AI Study Assistant
+Team Leader : Zeynep Dila Tetik
+Team Size : 1–3
+Project Type : Mobile
+Start Date : 30.05.2005
+Record Time : 04/03/2026 22:13:18
+====================
+
+=== Project Entry ===
+Project Name : University Course Planner
+Team Leader : Alperen Tetik
+Team Size : 10+
+Project Type : Desktop
+Start Date : 30.03.2016
+Record Time : 04/03/2026 22:14:19
+====================
+
